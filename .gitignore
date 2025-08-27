@@ -1,0 +1,14 @@
+# Fisiere sensibile
+.env
+
+# Foldere generate automat
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit
+.streamlit/
+
+# ChromaDB local
+chroma/
+chroma_db/
